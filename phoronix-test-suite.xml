@@ -1,0 +1,10 @@
+<?xml version="1.0"?>
+<PhoronixTestSuite>
+  <Options>
+    <Server>
+      <RemoteAccessPort>8088</RemoteAccessPort>
+      <WebSocketPort>8089</WebSocketPort>
+      <PhoromaticServerPort>443</PhoromaticServerPort>
+    </Server>
+  </Options>
+</PhoronixTestSuite>
